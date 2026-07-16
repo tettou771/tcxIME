@@ -7,7 +7,7 @@
 
 #import <Cocoa/Cocoa.h>
 #import <Carbon/Carbon.h>
-#include <sokol/sokol_app.h>
+#include <sokol/sokol_app_tc.h>
 
 using namespace std;
 // NOTE: Do NOT 'using namespace tc;' here - macOS Rect conflicts with trussc::Rect

@@ -3,7 +3,7 @@
 #ifdef _WIN32
 
 #include "tcxIME.h"
-#include <sokol/sokol_app.h>
+#include <sokol/sokol_app_tc.h>
 #include <string>
 
 using namespace std;
