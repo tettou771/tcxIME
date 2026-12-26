@@ -12,6 +12,6 @@
   ],
   "platforms": [
     "macos",
-    "win"
+    "windows"
   ]
 }
